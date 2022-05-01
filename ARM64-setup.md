@@ -12,6 +12,7 @@ Copy `cpl\arm\imdisk.cpl` and `cli\arm\imdisk.exe` to `C:\Windows\sysarm32`
 Copy `cpl\i386\imdisk.cpl` and `cli\i386\imdisk.exe` to `C:\Windows\syswow64`
 
 Then, create drivers and services:
+
 `sc create imdisk type= kernel error= ignore start= auto binPath= system32\drivers\imdisk.sys`
 
 `sc create awealloc type= kernel error= ignore start= auto binPath= system32\drivers\awealloc.sys`
@@ -19,6 +20,7 @@ Then, create drivers and services:
 `sc create imdsksvc type= own error= ignore start= auto binPath= imdsksvc.exe`
 
 Then, start drivers and services:
+
 `net start imdisk`
 
 `net start awealloc`
