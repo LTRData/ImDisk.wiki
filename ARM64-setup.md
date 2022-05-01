@@ -9,13 +9,13 @@ Copy `cpl\arm\imdisk.cpl` and `cli\arm\imdisk.exe` to `C:\Windows\sysarm32`
 Copy `cpl\i386\imdisk.cpl` and `cli\i386\imdisk.exe` to `C:\Windows\syswow64`
 
 Then, create drivers and services:
-`sc create imdisk type= kernel error= ignore start= auto binPath= system32\drivers\imdisk.sys
-sc create awealloc type= kernel error= ignore start= auto binPath= system32\drivers\awealloc.sys
-sc create imdsksvc type= own error= ignore start= auto binPath= imdsksvc.exe`
+`sc create imdisk type= kernel error= ignore start= auto binPath= system32\drivers\imdisk.sys`
+`sc create awealloc type= kernel error= ignore start= auto binPath= system32\drivers\awealloc.sys`
+`sc create imdsksvc type= own error= ignore start= auto binPath= imdsksvc.exe`
 
 Then, start drivers and services:
-`net start imdisk
-net start awealloc
-net start imdsksvc`
+`net start imdisk`
+`net start awealloc`
+`net start imdsksvc`
 
 This should get everything up and running on arm64 versions of Windows!
